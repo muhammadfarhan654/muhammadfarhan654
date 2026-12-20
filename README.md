@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Farhan 👋
 
-<!--
-**muhammadfarhan654/muhammadfarhan654** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **LUMS** (Class of 2029), interested in **machine learning, data science and software engineering**. I like solving hard problems and turning ideas into working software.
 
-Here are some ideas to get you started:
+- 🔭 **Currently building:** my first end-to-end ML project (coming soon)
+- 🧠 **Practicing:** data structures & algorithms on LeetCode, daily
+- 🌱 **Learning:** PyTorch, scikit-learn and full-stack web development
+- 🎯 **Looking for:** Software Engineering / ML / Data Science internships
+- 🤝 **Connect:** [LinkedIn](https://www.linkedin.com/in/muhammadfarhanqazi)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### 📌 Projects
+
+Coming soon. Follow along as I build!
